@@ -1,0 +1,6 @@
+﻿<p>• </p>
+    	<button title="Click to show/hide content" type="button" onclick="if(document.getElementById('DATA') .style.display=='none') {document.getElementById('DATA') .style.display=''}else{document.getElementById('DATA') .style.display='none'}">Show/hide</button><br/><div id="DATA" style="display:none">
+        	<p>♦♦</p>
+    		<p>-</p>
+         </div>
+         <hr/>

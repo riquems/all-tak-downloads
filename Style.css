@@ -1,0 +1,138 @@
+﻿@charset "utf-8";
+/* CSS Document */	
+
+/* Cor de Fundo */
+
+#languages img {
+margin: 3px;
+border: 0px;
+}
+
+table {
+    //display: none;
+}
+
+body {
+	background-color: black;
+	margin-top:0px;
+	margin-bottom:0px;
+	margin-left:0px;
+	margin-right:0px;
+	text-align:center;
+}
+
+#Conteudo {
+	text-align:left;
+	margin:0 auto;	
+    width: 1280px;
+}
+
+#freewha {
+    display: none;
+}
+
+/*Definição dos P*/
+p {
+	margin: 7px 0;
+	font-size: 15px;
+	font-family: Palatino Linotype;
+	color: white;
+}
+
+h1 {
+	font-family: Palatino Linotype;
+	color: white;
+}
+
+/*Pergaminho*/
+.intro {
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+.pergaminho {
+    position: absolute;
+    left: 300;
+    width: 1020px;
+    top: 22px;
+}
+
+/*Definição dos Links*/
+a:link {
+	font-weight: bold;
+	font-size: 14px;
+	font-family: Palatino Linotype;
+	color: rgb(0,0,255);
+	text-decoration: none;
+}
+
+a:active {
+	font-weight: bold;
+	font-size: 14px;
+	font-family: Palatino Linotype;
+	color: rgb(200,200,0);
+}
+
+a:visited {
+	font-weight: bold;
+	font-size: 14px;
+	font-family: Palatino Linotype;
+	color: rgb(255,00,0)
+}
+
+a.Index {
+	font-weight: bold;
+	font-style: normal;
+	font-size: 14px;
+	font-family: Palatino Linotype;
+	color: rgb(255,255,255)
+}
+
+/*Formatação do p da pagina Tutoriais*/
+.tutop p {
+	margin-left: 50px;
+}
+
+.tutop img {
+	margin-left: 50px;
+}
+
+.tutop button {
+	margin-left: 50px;
+}
+
+/*margem para os textos*/
+.Text {
+	margin-left: 125px;
+	margin-right: 125px;
+	line-height: 180%;
+}
+
+/*Downloads img style*/
+.imagem img
+{
+	border-bottom: 3px solid transparent;
+}
+
+.imagem img:hover
+{
+	border-bottom: 3px solid transparent;
+}
+
+
+.ATKText
+{
+	margin-left: 125px;
+	margin-right: 125px;
+	line-height: 180%;
+}
+
+/*ATKDownloads img style*/
+
+.ATKText img
+{
+	position: relative;
+	top: 3.3px;
+}
+
